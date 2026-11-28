@@ -31,8 +31,8 @@ the end
 
 I also recommend to add all the videos from the video folder from base game all the rest are fine other then weekend1 that you need to convert codec
 
-It also runs better then itch.io/newgorudns from my testing at itch.io/newgrounds 20 fps and this running at 60 fps
+It also runs better then itch.io/Newgrounds from my testing at itch.io/Newgrounds 20 fps and this running at 60 fps
 
 20 fps on songs that were hard to run anyways run at 60 like this 
 
-also its kinda hard but it is smaller
+also its kinda hard but it is smaller only smaller by like 125 mb its 820 MB
