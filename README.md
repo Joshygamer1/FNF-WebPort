@@ -9,6 +9,8 @@ go here website were funkin is with out extra stuff https://html-classic.itch.zo
 
 and download this plugin https://chromewebstore.google.com/detail/save-all-resources/abpdnfjocnmdomablahdcfnoggeeiedb
 
+also needed is node.js https://nodejs.org/en
+
 and you download a plugin or use a plugin you use 
 
 and now here comes the silly stuff
