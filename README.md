@@ -1,2 +1,28 @@
 # FNF-WebPort
-This lets you use the Web Release of funkin if your pc can't run the real exe
+Hello and to day I will be showing you kinda on how to get FNF WebPort working 
+
+YOU NEED THE BASE GAME FOR THE WEEKEND CUTSCENES AND THE SONGS
+
+First
+
+go here website were funkin is with out extra stuff https://html-classic.itch.zone/html/16944508-1877713/index.html?v=1786550551
+
+and download this plugin https://chromewebstore.google.com/detail/save-all-resources/abpdnfjocnmdomablahdcfnoggeeiedb
+
+and you download a plugin or use a plugin you use 
+
+and now here comes the silly stuff
+
+fnf has this thing were you need every inst to do that go in freeplay with F12 open and hover over every song and boom there all laoded
+
+next go to ONE song in each week and play them one difficulty don't matter and just switch to pico and bf a cuple of times while at it dont play pico mixes Other then the weekend just one song
+
+and then some how get the files you have from funkin ""IDK"" 
+
+also make sure you convert the weekends cutscenses codec to H264
+
+and also convert the songs ogg files to mp3 
+
+and then download my Game.bat server.js
+
+the end
