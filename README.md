@@ -26,3 +26,5 @@ and also convert the songs ogg files to mp3
 and then download my Game.bat server.js
 
 the end
+
+I also recommend to add all the videos from the video folder from base game all the rest are fine other then weekend1 that you need to convert codec
