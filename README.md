@@ -44,11 +44,8 @@ Credits
 
 Funkin' Team
 
-for making Funkin' and that
-
+for code and art and for making the game and the list goes on
 
 hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
 
 https://gamejolt.com/games/FNF-webport-Witty-mod/1124082
-
-for code and art and list goes on
