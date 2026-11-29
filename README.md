@@ -39,3 +39,9 @@ It also runs better then itch.io/Newgrounds from my testing at itch.io/Newground
 20 fps on songs that were hard to run anyways run at 60 like this 
 
 also its kinda hard but it is smaller only smaller by like 125 mb its 820 MB
+
+Cedits
+
+Funkin team
+
+for code and art and list goes on
