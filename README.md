@@ -1,3 +1,5 @@
+[The Modding Docs are Out](https://github.com/Joshygamer1/FNF-WebPort/wiki)
+
 # FNF-WebPort
 
 Hello and today I will be showing you kinda on how to get FNF WebPort working
@@ -53,4 +55,4 @@ for code and art and for making the game and the list goes on
 https://gamejolt.com/games/FNF-webport-Whitty-mod/1124082
 
 
-modding docs soon!??!!?!?!?!
+[The Modding Docs are Out](https://github.com/Joshygamer1/FNF-WebPort/wiki)
