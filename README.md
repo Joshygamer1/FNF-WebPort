@@ -1,6 +1,8 @@
 # FNF-WebPort
 Hello and to day I will be showing you kinda on how to get FNF WebPort working 
 
+also this is the first modern V-slice port that also needs no compiling to run its just files you find on itch.io/newgroudns
+
 YOU NEED THE BASE GAME FOR THE WEEKEND CUTSCENES AND THE SONGS
 
 First
