@@ -26,6 +26,8 @@ fnf has this thing where you need every inst to do that go in freeplay with F12 
 
 next go to ONE song in each week and play them one difficulty doesn't matter and just switch to pico and bf a couple of times while at it don't play pico mixes other than the weekend just one song
 
+ALSO FOR THE BASE GAME SONGS MOVE THEM INTO assets\songs also get the charts and move them to assets\data\songs
+
 and then somehow get the files you have from Funkin at itch.io/Newgrounds
 
 also make sure you convert the weekends cutscenes codec to H.264
@@ -33,6 +35,9 @@ also make sure you convert the weekends cutscenes codec to H.264
 and also convert the songs OGG files to MP3
 
 and then download my Game.bat server.js
+
+if you have FFmpeg or want a fast way to convert the Ogg's to Mp3 download it https://www.ffmpeg.org/
+and it will auto do it for you Make sure to get the bat script called Ogg to Mp3.bat from here as well for it
 
 # the end
 
