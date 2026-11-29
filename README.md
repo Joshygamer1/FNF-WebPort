@@ -44,4 +44,9 @@ Cedits
 
 Funkin team
 
+
+hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
+
+https://gamejolt.com/games/FNF-webport-Witty-mod/1124082
+
 for code and art and list goes on
