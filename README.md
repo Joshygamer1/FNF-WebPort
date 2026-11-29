@@ -48,6 +48,9 @@ Funkin' Team
 
 for code and art and for making the game and the list goes on
 
-# hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
+# hey news if you want to test this before set up I made a mod
 
 https://gamejolt.com/games/FNF-webport-Whitty-mod/1124082
+
+
+modding docs soon!??!!?!?!?!
