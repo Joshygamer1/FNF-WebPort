@@ -22,7 +22,7 @@ fnf has this thing were you need every inst to do that go in freeplay with F12 o
 
 next go to ONE song in each week and play them one difficulty don't matter and just switch to pico and bf a cuple of times while at it dont play pico mixes Other then the weekend just one song
 
-and then some how get the files you have from funkin ""IDK"" 
+and then some how get the files you have from funkin ""IDK"" were you got them from yk yk
 
 also make sure you convert the weekends cutscenses codec to H264
 
