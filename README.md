@@ -6,7 +6,7 @@ Hello and today I will be showing you kinda on how to get FNF WebPort working
 
 YOU NEED THE BASE GAME FOR THE WEEKEND CUTSCENES AND THE SONGS
 
-First
+# First
 
 go here website where Funkin is without extra stuff https://html-classic.itch.zone/html/16944508-1877713/index.html?v=1786550551
 
@@ -16,7 +16,9 @@ also needed is Node.js https://nodejs.org/en
 
 and you download a plugin or use a plugin you use
 
-and now here comes the silly stuff
+and now here comes 
+
+# the silly stuff
 
 fnf has this thing where you need every inst to do that go in freeplay with F12 open and hover over every song and boom they're all loaded
 
@@ -30,7 +32,7 @@ and also convert the songs OGG files to MP3
 
 and then download my Game.bat server.js
 
-the end
+# the end
 
 I also recommend to add all the videos from the video folder from base game all the rest are fine other than weekend1 that you need to convert codec
 
@@ -40,12 +42,12 @@ It also runs better than itch.io/Newgrounds from my testing at itch.io/Newground
 
 also its kinda hard but its smaller only smaller by like 125 MB its 820 MB
 
-Credits
+# Credits
 
 Funkin' Team
 
 for code and art and for making the game and the list goes on
 
-hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
+# hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
 
-https://gamejolt.com/games/FNF-webport-Witty-mod/1124082
+https://gamejolt.com/dashboard/games/1124082/details
