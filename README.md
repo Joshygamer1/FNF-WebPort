@@ -50,4 +50,4 @@ for code and art and for making the game and the list goes on
 
 # hey news if you want to test this before set up I made a mod modding docs soon!??!!?!?!?!
 
-https://gamejolt.com/dashboard/games/1124082/details
+https://gamejolt.com/games/FNF-webport-Whitty-mod/1124082
